@@ -15,3 +15,9 @@ Využijte cyklus a podmínku k procházení pole aut a vypište informace o aute
 
 ### 4. SQL dotaz
 Sepište dotaz do vzorové databáze employees. Z databáze zjistěte, kolik zaměstnanců měla společnost k datu 1.8.2022 a jaký byl jejich průměrný plat. 
+
+## Licence
+
+© Adam Fišer. Zadání cvičení je dostupné pod licencí [CC BY-NC-SA 4.0](LICENSE): uveďte autora a odkaz na zdroj, neužívejte komerčně, odvozená díla šiřte pod stejnou licencí.
+
+Startovací kód a testy jsou pod licencí [MIT](LICENSE-CODE). Vlastní řešení zůstává dílem svého autora.
